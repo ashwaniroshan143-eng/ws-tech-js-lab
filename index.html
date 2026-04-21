@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JS Lab</title>
+</head>
+<body>
+
+<button onclick="showTime()">Show Time</button>
+<p id="time"></p>
+
+<input type="text" id="inputBox">
+<button onclick="showInput()">Show Input</button>
+
+<div id="box" style="width:100px;height:100px;background:red;"></div>
+<button onclick="changeColor()">Change Color</button>
+
+<input type="text" id="name">
+<button onclick="validateName()">Validate Name</button>
+
+<div id="message"></div>
+<button onclick="showMessage('Hello Student')">Show Message</button>
+
+<form onsubmit="return validateForm()">
+    <input type="text" id="empName" placeholder="Name">
+    <input type="email" id="empEmail" placeholder="Email">
+    <button type="submit">Submit</button>
+</form>
+
+<script src="script.js"></script>
+</body>
+</html>
